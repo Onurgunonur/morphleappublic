@@ -5,7 +5,7 @@ friendly creature who transforms into different animals — each with its own
 movement and ability — to dash, climb, glide, and fly across a world of puzzles
 and collectibles.
 
-© 2026 Onur Gün · https://www.tiktok.com/@morpho7059 All rights reserved.
+© 2026 Onur Gün · All rights reserved.
 
 ---
 
@@ -81,7 +81,8 @@ Multiplatform. Audio is generated on the fly, so no audio assets ship in the app
 
 ## Contact
 
-**Onur Gün** — [gunonur@gmail.com](https://www.tiktok.com/@morpho7059)
+**Onur Gün** — [gunonur@gmail.com]
+https://www.tiktok.com/@morpho7059
 
 ---
 
