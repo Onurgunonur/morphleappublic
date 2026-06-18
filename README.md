@@ -83,7 +83,6 @@ Multiplatform. Audio is generated on the fly, so no audio assets ship in the app
 
 **Onur Gün** — [gunonur@gmail.com]
 https://www.tiktok.com/@morpho7059
-google.com, pub-6208974400211440, DIRECT, f08c47fec0942fa0
 
 ---
 
